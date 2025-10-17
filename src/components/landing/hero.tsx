@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function Hero() {
 
@@ -18,7 +17,7 @@ export function Hero() {
             <div className="max-w-3xl flex-none sm:max-w-5xl lg:max-w-none">
               <div className="-m-2 rounded-xl bg-secondary/20 p-2 ring-1 ring-inset ring-primary/10 lg:-m-4 lg:rounded-2xl lg:p-4">
                 <Image
-                  src="/ptm.png"
+                  src="/ptm.jpg"
                   alt="Imagen de ptm"
                   width={1200}
                   height={800}
