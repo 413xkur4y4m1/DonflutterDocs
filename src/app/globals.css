@@ -4,20 +4,20 @@
 
 @layer base {
   :root {
-    --background: 243 50% 98%; /* #f9f9fe */
+    --background: 243 30% 98%; /* Adjusted for a very light purple-gray */
     --foreground: 240 10% 3.9%;
     --card: 255 100% 100%; /* white */
     --card-foreground: 240 10% 3.9%;
     --popover: 255 100% 100%;
     --popover-foreground: 240 10% 3.9%;
-    --primary: 243 57% 50%; /* #3f37c9 */
+    --primary: 243 57% 50%; /* palatinate_blue */
     --primary-foreground: 0 0% 98%;
-    --secondary: 243 56% 90%; /* #d8d7f4 */
+    --secondary: 229 83% 60%; /* neon_blue */
     --secondary-foreground: 240 10% 3.9%;
     --muted: 240 4.8% 95.9%;
     --muted-foreground: 240 3.8% 46.1%;
-    --accent: 194 85% 62%; /* #4cc9f0 */
-    --accent-foreground: 240 10% 3.9%;
+    --accent: 333 93% 56%; /* rose */
+    --accent-foreground: 0 0% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 5.9% 90%;
@@ -38,13 +38,13 @@
     --card-foreground: 0 0% 98%;
     --popover: 243 30% 8%;
     --popover-foreground: 0 0% 98%;
-    --primary: 243 57% 60%; /* lighter #584ff1 */
+    --primary: 243 57% 60%; /* lighter palatinate_blue */
     --primary-foreground: 0 0% 98%;
-    --secondary: 243 30% 15%;
+    --secondary: 229 83% 50%; /* darker neon_blue */
     --secondary-foreground: 0 0% 98%;
     --muted: 243 30% 15%;
     --muted-foreground: 0 0% 63.9%;
-    --accent: 194 85% 62%; /* #4cc9f0 */
+    --accent: 333 93% 66%; /* lighter rose */
     --accent-foreground: 240 10% 3.9%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;

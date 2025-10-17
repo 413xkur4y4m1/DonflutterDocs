@@ -1,6 +1,5 @@
 import { Header } from '@/components/layout/header';
 import { Hero } from '@/components/landing/hero';
-import { ColorPaletteDisplay } from '@/components/landing/color-palette-display';
 import { ProjectDocs } from '@/components/landing/project-docs';
 import { Footer } from '@/components/layout/footer';
 import { Section } from '@/components/shared/section';
@@ -12,15 +11,11 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         
-        <div className="bg-secondary/20">
-          <Section title="Color Palette" subtitle="A vibrant and modern color scheme for Bibliotech.">
-            <ColorPaletteDisplay />
+        <div className="bg-secondary/5">
+          <Section title="Documentación del Proyecto y Distribución de Tareas" subtitle="Una descripción general de la arquitectura, los patrones y las responsabilidades del equipo.">
+            <ProjectDocs />
           </Section>
         </div>
-        
-        <Section title="Project Documentation" subtitle="An overview of the project's architecture and team responsibilities.">
-          <ProjectDocs />
-        </Section>
 
       </main>
       <Footer />
