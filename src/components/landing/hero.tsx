@@ -10,7 +10,7 @@ export function Hero() {
             Donflutter docs
           </h1>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Una demostración de una aplicación moderna de frontend construida con Next.js y Tailwind CSS, mostrando una paleta de colores vibrante y documentación de proyecto estructurada.
+            documentacion de Donflutter y su pandilla
           </p>
         </div>
           <div className="mx-auto mt-16 flex max-w-2xl sm:mt-24 lg:ml-10 lg:mr-0 lg:mt-0 lg:max-w-none lg:flex-none xl:ml-32">
