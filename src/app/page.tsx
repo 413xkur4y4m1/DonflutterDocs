@@ -12,7 +12,7 @@ export default function Home() {
         <Hero />
         
         <div className="bg-secondary/5">
-          <Section title="Documentación del Proyecto y Distribución de Tareas" subtitle="Una descripción general de la arquitectura, los patrones y las responsabilidades del equipo.">
+          <Section title="Documentación del Proyecto y Distribución de Tareas" subtitle="documentacion de Donflutter y su pandilla">
             <ProjectDocs />
           </Section>
         </div>
